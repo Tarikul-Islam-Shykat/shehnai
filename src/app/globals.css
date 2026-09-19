@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-light: #FAF7F2;
+    --text-primary: #1C1917;
+    --text-secondary: #78716C;
+    --accent-bronze: #73543B;
+    --accent-gold: #C5A880;
+    --accent-crimson: #881A2B;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #1C1917;
+    overflow-x: hidden;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* 3D Gate & Architectural Perspective */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Modern Luxury Foil & Accent Text */
+.bronze-gradient-text {
+  background: linear-gradient(135deg, #73543B 0%, #A88363 50%, #73543B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(135deg, #B38E5B 0%, #E6CA9E 50%, #96703F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.editorial-serif {
+  font-family: 'Cormorant Garamond', 'Cinzel', Georgia, serif;
+}
+
+.arabic-calligraphy {
+  font-family: 'Amiri', serif;
+}
+
+/* Smooth Luxury Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EFE6;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A880;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #73543B;
+}
